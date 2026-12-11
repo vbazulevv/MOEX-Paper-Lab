@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "model_version": "shrink-drift20-v1",
-  "generated_at_msk": "2026-12-10T09:54:31.518118+03:00",
-  "snapshot_cutoff_msk": "2026-12-10T09:53:57.412629+03:00",
+  "generated_at_msk": "2026-12-11T03:14:59.550505+03:00",
+  "snapshot_cutoff_msk": "2026-12-11T03:14:18.023685+03:00",
   "requested_tickers": 38,
   "daily_rows": 11392,
   "all_failed": false,
